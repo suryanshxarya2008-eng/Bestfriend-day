@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Friends Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SCREEN 1: EMAIL INBOX -->
+    <div id="email-screen" class="screen active">
+        <div class="email-container">
+            <div class="email-header">📬 Inbox (1)</div>
+            <div class="email-row" id="email-trigger">
+                <span class="email-sender">joydeep 👑</span>
+                <span class="email-subject">yo</span>
+                <span class="email-badge">new</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 2: SCANNER -->
+    <div id="scanner-screen" class="screen">
+        <h2 class="title">Measuring your<br><span>bestie energy...</span></h2>
+        <div class="percentage" id="percentage-text">0%</div>
+        <div class="status-text" id="status-text">SCANNING VIBE LEVELS...</div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- SCREEN 3: BALLOONS & MEMES -->
+    <div id="meme-screen" class="screen">
+        <h2 class="title">Pop the balloons 🎈</h2>
+        <p class="subtitle">Each one holds a little truth</p>
+        
+        <div class="balloon-container" id="balloon-container"></div>
+
+        <!-- Polaroid Card -->
+        <div class="meme-card" id="meme-card">
+            <div class="polaroid">
+                <img id="meme-img" src="" alt="Meme">
+                <div class="polaroid-blur">with love</div>
+                <p id="meme-caption" class="caption"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCREEN 4: THE LETTER -->
+    <div id="letter-screen" class="screen">
+        <div class="letter-box">
+            <h3>Hey Bestie,</h3>
+            <p id="typing-text"></p>
+            <h4 class="signature">Always yours, Joydeep ✨</h4>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
